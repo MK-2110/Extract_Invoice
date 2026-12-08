@@ -1,8 +1,17 @@
-# Extract_Invoice
+# Shipping Bill Extractor
 
-A Streamlit application for bulk data extraction from Indian Customs Shipping Bill PDFs without utilizing external APIs.
+Extracts data in bulk from Indian Customs Shipping Bill PDFs, without external APIs.
 
-## Setup
+## Features
+- Reads invoice number, currency, exchange rate, consignee and line items
+- Exports the results to Excel
+- Runs locally
 
-1. `pip install -r requirements.txt`
-2. `streamlit run streamlit_app.py`
+## Built with
+Python, pdfplumber, pandas, openpyxl, Streamlit
+
+## Run it
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
